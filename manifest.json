@@ -1,1 +1,20 @@
-{"name":"Meu Treino","short_name":"Treino","start_url":"./","display":"standalone","background_color":"#10151d","theme_color":"#10151d","icons":[{"src":"icon.png","sizes":"512x512","type":"image/png"}]}
+
+{
+  "name": "Meu Treino",
+  "short_name": "Treino",
+  "lang": "pt-BR",
+  "start_url": "/meu-treino/",
+  "scope": "/meu-treino/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#10151d",
+  "theme_color": "#10151d",
+  "icons": [
+    {
+      "src": "/meu-treino/icon.png?v=3",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
